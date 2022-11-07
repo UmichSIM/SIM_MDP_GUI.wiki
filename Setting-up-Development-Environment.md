@@ -30,4 +30,31 @@ Each release has it's own additional package of extra assets and maps. This addi
 TODO
 
 # Backend
-## Install Poetry
+## Windows Specific Instructions
++ Download python [here](https://www.python.org/downloads/windows/). Note that currently only python3.8 is supported by the project.
++ Install poetry [here](https://python-poetry.org/docs/#installation)
++ clone this repository
++ Instead of normal `poetry install`, need to ignore linux-only packages
+```bash
+poetry install --only "main, dev"
+```
++ [ ] there's an additional configuration which I forgot...
+
+## Linux/MacOS Specific Instruction
++ clone and enter this repo
++ Install [pyenv](https://github.com/pyenv/pyenv) and
+```bash
+pyenv install 3.8.13
+pyenv shell 3.8.13
+poetry env use $(which python)
+poetry install
+```
+## General Instruction
++ enter poetry environment
+```bash
+poetry shell
+```
++ try any python file inside `scripts` folder
+```
+python pure_wizard.py
+```
