@@ -56,5 +56,5 @@ poetry shell
 ```
 + try any python file inside `scripts` folder
 ```
-python pure_wizard.py
+python scripts/pure_wizard.py
 ```
