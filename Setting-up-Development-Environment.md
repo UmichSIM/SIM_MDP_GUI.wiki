@@ -3,7 +3,7 @@ The section describes how to setup environment for both frontend and backend dev
 # Carla Installation
 ## System Requirements
 + Currently Only support Windows or Linux
-+ Graphics card with at least ~6GB~ memory.
++ Graphics card with at least `6GB` memory.
 
 Referenced from [quickstart - carla](https://carla.readthedocs.io/en/latest/start_quickstart/).
 ## Packaged Version
@@ -17,10 +17,12 @@ Each release has it's own additional package of extra assets and maps. This addi
 
 On Linux:
 
-move the package to the Import folder and run the following script to extract the contents:
-        cd path/to/carla/root
+move the package to the Import folder and run the following script to extract the contents:'
+```bash
+cd path/to/carla/root
+./ImportAssets.sh
+```
 
-        ./ImportAssets.sh
 On Windows:
 
 Extract the contents directly in the root folder.
