@@ -38,8 +38,10 @@ TODO
 ```bash
 poetry install --only "main, dev"
 ```
-+ [ ] there's an additional configuration which I forgot...
-
++ As an _Administrator_, set the [execution policy](https://stackoverflow.com/questions/4037939/powershell-says-execution-of-scripts-is-disabled-on-this-system) by typing this into your PowerShell window:
+```
+Set-ExecutionPolicy RemoteSigned
+```
 ## Linux/MacOS Specific Instruction
 + clone and enter this repo
 + Install [pyenv](https://github.com/pyenv/pyenv) and
